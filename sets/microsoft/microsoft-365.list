@@ -1,7 +1,7 @@
 # Microsoft 365 服务域名
 # Source: Microsoft 365 官方端点服务 endpoints.office.com(厂商一手数据)
-# Generated: 2026-10-30T07:50:47Z
-# Rules: 126
+# Generated: 2026-11-30T10:44:09Z
+# Rules: 125
 #
 DOMAIN-SUFFIX,aadrm.com
 DOMAIN-SUFFIX,acompli.net
@@ -81,7 +81,6 @@ DOMAIN,ajax.aspnetcdn.com
 DOMAIN,aka.ms
 DOMAIN,amp.azure.net
 DOMAIN,apis.live.net
-DOMAIN,auth.gfx.ms
 DOMAIN,autologon.microsoftazuread-sso.com
 DOMAIN,c.bing.com
 DOMAIN,c.bing.net
