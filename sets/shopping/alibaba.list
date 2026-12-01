@@ -1,7 +1,7 @@
 # 阿里巴巴系域名
 # Source: v2fly/domain-list-community 官方发布物 dlc.dat_plain.yml 的「alibaba」(MIT);@属性已去除、取整份清单
-# Generated: 2026-11-19T09:36:42Z
-# Rules: 466
+# Generated: 2026-12-01T18:14:08Z
+# Rules: 467
 #
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
@@ -64,6 +64,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alibabacorp.com
 DOMAIN-SUFFIX,alibabadesign.com
 DOMAIN-SUFFIX,alibabadns.com
