@@ -1,7 +1,7 @@
 # 券商、金融科技与部分海外银行域名
 # Source: v2fly/domain-list-community 官方发布物 dlc.dat_plain.yml 的「category-finance」(MIT);@属性已去除、取整份清单
-# Generated: 2026-11-16T08:43:28Z
-# Rules: 661
+# Generated: 2026-12-04T02:37:49Z
+# Rules: 662
 #
 DOMAIN,standchartbank.sc.omtrdc.net
 DOMAIN,standchartbank.tt.omtrdc.net
@@ -415,6 +415,7 @@ DOMAIN-SUFFIX,otpbank.ru
 DOMAIN-SUFFIX,parsian-bank.com
 DOMAIN-SUFFIX,payment.ru
 DOMAIN-SUFFIX,paypay-bank.co.jp
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pervbank.ru
 DOMAIN-SUFFIX,phoenix-ca.ru
 DOMAIN-SUFFIX,pikhtabank.ru
