@@ -1,7 +1,7 @@
 # 加密货币交易所与钱包域名
 # Source: v2fly/domain-list-community 官方发布物 dlc.dat_plain.yml 的「category-cryptocurrency」(MIT);@属性已去除、取整份清单
-# Generated: 2026-11-16T08:43:28Z
-# Rules: 241
+# Generated: 2026-12-05T09:55:03Z
+# Rules: 247
 #
 DOMAIN,bybit-exchange.github.io
 DOMAIN,bybit.ada.support
@@ -86,6 +86,9 @@ DOMAIN-SUFFIX,bybit-global.com
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.org
 DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bycbe.com
 DOMAIN-SUFFIX,bycsi.com
@@ -127,6 +130,8 @@ DOMAIN-SUFFIX,ethereum.org
 DOMAIN-SUFFIX,etherscan.io
 DOMAIN-SUFFIX,fantom.foundation
 DOMAIN-SUFFIX,fantom.network
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,fiat24.com
 DOMAIN-SUFFIX,flare.network
 DOMAIN-SUFFIX,fundingrates.xyz
@@ -234,6 +239,7 @@ DOMAIN-SUFFIX,wisecoin.com
 DOMAIN-SUFFIX,wiseid.com
 DOMAIN-SUFFIX,wisekey.com
 DOMAIN-SUFFIX,wisekey.com.hk
+DOMAIN-SUFFIX,wsot2022.com
 DOMAIN-SUFFIX,wynd.network
 DOMAIN-SUFFIX,wyndlabs.ai
 DOMAIN-SUFFIX,xhpjc6-cdn-settings.appsflyersdk.com

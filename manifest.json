@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "baseURL": "https://raw.githubusercontent.com/pafekutoburu/minerva-rulesets/refs/heads/main/",
- "generatedAt": "2026-12-04T02:37:49Z",
+ "generatedAt": "2026-12-05T09:55:03Z",
  "entries": [
   {
    "path": "sets/ai/anthropic.list",
@@ -30,11 +30,11 @@
    "displayName": "加密货币交易所与钱包域名",
    "category": "crypto",
    "tags": [],
-   "ruleCount": 241,
+   "ruleCount": 247,
    "layer": "mirrored",
    "summary": "加密货币交易所、钱包与相关服务的域名:币安、OKX、Bybit、Kraken、KuCoin、Gate、火币、Trust Wallet 等二十多家,来自 v2fly 社区维护的域名库(MIT)。Minerva 只换写法、不改内容。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-11-16T08:44:08Z",
+   "updatedAt": "2026-12-05T09:55:03Z",
    "upstream": {
     "repository": "v2fly/domain-list-community",
     "homepage": "https://github.com/v2fly/domain-list-community",
@@ -79,7 +79,7 @@
    "layer": "mirrored",
    "summary": "⚠️ 这是一份混装清单,照 v2fly 社区库的 category-finance 原样收录:全球券商与金融科技(盈透 IBKR、嘉信 Schwab、富途、老虎、长桥、Wise、N26、Stripe 等)加上伊朗、日本、缅甸、俄罗斯的银行。不含中国大陆的银行与券商,那两份单独列。Minerva 只换写法、不改内容。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-04T02:37:49Z",
+   "updatedAt": "2026-12-04T02:38:37Z",
    "upstream": {
     "repository": "v2fly/domain-list-community",
     "homepage": "https://github.com/v2fly/domain-list-community",
@@ -187,11 +187,11 @@
    "displayName": "中国大陆 IPv6 地址段",
    "category": "region",
    "tags": [],
-   "ruleCount": 2046,
+   "ruleCount": 2047,
    "layer": "authored",
    "summary": "分配给中国大陆组织的 IPv6 网段,来自 APNIC 每日发布的注册数据。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-11-27T10:15:22Z"
+   "updatedAt": "2026-12-05T09:55:03Z"
   },
   {
    "path": "sets/shopping/alibaba.list",
@@ -278,9 +278,9 @@
     "license": "MIT",
     "listURL": "https://anti-ad.net/surge.txt"
    },
-   "ruleCount": 100562,
-   "updatedAt": "2026-12-02T15:13:27Z",
-   "contentHash": "36641ff9c02fa1d6c601df491f1391a5588e6d4d4e3b538d2e5500dcd2198bd3"
+   "ruleCount": 101200,
+   "updatedAt": "2026-12-05T01:09:32Z",
+   "contentHash": "dfab428f18acddbb0af766027a415cf38de5013b8ae52ee96e50f656b6a275cd"
   },
   {
    "path": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
@@ -320,9 +320,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt"
    },
-   "ruleCount": 208460,
-   "updatedAt": "2026-12-04T02:37:49Z",
-   "contentHash": "1465e98563b8263f6d1b1e7c5fcc2d0abdaa318aa97f74874c00b06940358d4b"
+   "ruleCount": 208802,
+   "updatedAt": "2026-12-05T09:55:03Z",
+   "contentHash": "09218912ffb892800e5466a9b055346a0a755714d33bef89e03deb81978fa613"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt",
@@ -419,9 +419,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/gfw.txt"
    },
-   "ruleCount": 4484,
-   "updatedAt": "2026-11-28T09:33:07Z",
-   "contentHash": "a8c7b83648304bc10a0a2e20002120bee70f3716430ec26ea8defd7acab5a9d1"
+   "ruleCount": 4487,
+   "updatedAt": "2026-12-05T09:55:03Z",
+   "contentHash": "a5719b2176c564c1e8a9856448627636dbcd5000ea52504d4000a5f6611ea9ab"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/greatfire.txt",
@@ -462,8 +462,8 @@
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/tld-not-cn.txt"
    },
    "ruleCount": 817,
-   "updatedAt": "2026-12-04T02:37:49Z",
-   "contentHash": "bdec1b155c0457f2a179e09551fa109664e0045d63a2ce510fa3ed1712a97ae2"
+   "updatedAt": "2026-12-05T09:55:03Z",
+   "contentHash": "210c3b559d414a276ef74da90309675f1c387bdb91cf853e89c9e6430612391f"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/private.txt",
