@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "baseURL": "https://raw.githubusercontent.com/pafekutoburu/minerva-rulesets/refs/heads/main/",
- "generatedAt": "2026-12-05T09:55:03Z",
+ "generatedAt": "2026-12-06T09:36:02Z",
  "entries": [
   {
    "path": "sets/ai/anthropic.list",
@@ -34,7 +34,7 @@
    "layer": "mirrored",
    "summary": "加密货币交易所、钱包与相关服务的域名:币安、OKX、Bybit、Kraken、KuCoin、Gate、火币、Trust Wallet 等二十多家,来自 v2fly 社区维护的域名库(MIT)。Minerva 只换写法、不改内容。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-05T09:55:03Z",
+   "updatedAt": "2026-12-05T09:55:50Z",
    "upstream": {
     "repository": "v2fly/domain-list-community",
     "homepage": "https://github.com/v2fly/domain-list-community",
@@ -154,11 +154,11 @@
    "displayName": "公开 STUN 服务器域名",
    "category": "network",
    "tags": [],
-   "ruleCount": 266,
+   "ruleCount": 265,
    "layer": "authored",
    "summary": "公开 STUN 服务器的域名。STUN 是设备用来发现自己公网 IP 的协议,浏览器里的 WebRTC 会用它。拦掉这些域名可以减少一类 IP 泄漏,代价是某些语音/视频通话可能受影响。候选名单来自 pradt2/always-online-stun(MIT),但收录判据是 Minerva 自己的:CI 每天向每台候选与在册服务器发真实 STUN 请求,只收 7 天内有响应的 —— 死掉的 STUN 服务器不会泄漏你的 IP,留着只是虚胖;哪天它复活了,次日就会回到清单里。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-02T23:30:40Z"
+   "updatedAt": "2026-12-06T09:36:02Z"
   },
   {
    "path": "sets/region/cn-asn.list",
@@ -191,7 +191,7 @@
    "layer": "authored",
    "summary": "分配给中国大陆组织的 IPv6 网段,来自 APNIC 每日发布的注册数据。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-05T09:55:03Z"
+   "updatedAt": "2026-12-05T09:55:50Z"
   },
   {
    "path": "sets/shopping/alibaba.list",
@@ -320,9 +320,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt"
    },
-   "ruleCount": 208802,
-   "updatedAt": "2026-12-05T09:55:03Z",
-   "contentHash": "09218912ffb892800e5466a9b055346a0a755714d33bef89e03deb81978fa613"
+   "ruleCount": 209169,
+   "updatedAt": "2026-12-06T09:36:02Z",
+   "contentHash": "50966924a662da94af25421c1933b4f4221aaaa0243a2582f102abe8b3a0d1af"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt",
@@ -462,8 +462,8 @@
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/tld-not-cn.txt"
    },
    "ruleCount": 817,
-   "updatedAt": "2026-12-05T09:55:03Z",
-   "contentHash": "210c3b559d414a276ef74da90309675f1c387bdb91cf853e89c9e6430612391f"
+   "updatedAt": "2026-12-06T09:36:02Z",
+   "contentHash": "bdec1b155c0457f2a179e09551fa109664e0045d63a2ce510fa3ed1712a97ae2"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/private.txt",
