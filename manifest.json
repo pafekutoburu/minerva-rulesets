@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "baseURL": "https://raw.githubusercontent.com/pafekutoburu/minerva-rulesets/refs/heads/main/",
- "generatedAt": "2026-12-07T10:39:35Z",
+ "generatedAt": "2026-12-08T12:31:03Z",
  "entries": [
   {
    "path": "sets/ai/anthropic.list",
@@ -278,9 +278,9 @@
     "license": "MIT",
     "listURL": "https://anti-ad.net/surge.txt"
    },
-   "ruleCount": 101200,
-   "updatedAt": "2026-12-05T01:09:32Z",
-   "contentHash": "dfab428f18acddbb0af766027a415cf38de5013b8ae52ee96e50f656b6a275cd"
+   "ruleCount": 102453,
+   "updatedAt": "2026-12-08T06:11:04Z",
+   "contentHash": "263423a0abded3380c5abb0942021e6e065dc48d48b302081888c6765b2604b4"
   },
   {
    "path": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
@@ -320,9 +320,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt"
    },
-   "ruleCount": 209513,
-   "updatedAt": "2026-12-07T10:39:35Z",
-   "contentHash": "d574dce7f11e8c17736581a6efb42241b11ab8ee916d7ddacd202ff0623c06cd"
+   "ruleCount": 210950,
+   "updatedAt": "2026-12-08T12:31:03Z",
+   "contentHash": "79e49f11a359500fa6f297b153b871619a7d7990527d8c0ebc20d248fb69601c"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt",
