@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "baseURL": "https://raw.githubusercontent.com/pafekutoburu/minerva-rulesets/refs/heads/main/",
- "generatedAt": "2026-12-08T12:31:03Z",
+ "generatedAt": "2026-12-09T13:52:06Z",
  "entries": [
   {
    "path": "sets/ai/anthropic.list",
@@ -165,11 +165,11 @@
    "displayName": "中国大陆自治系统号(ASN)",
    "category": "region",
    "tags": [],
-   "ruleCount": 6399,
+   "ruleCount": 6400,
    "layer": "authored",
    "summary": "分配给中国大陆组织的自治系统号(ASN)。ASN 是「一整家网络运营商」的编号,比按 IP 段判断更粗但更稳,来自 APNIC 每日发布的注册数据。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-11-25T10:39:00Z"
+   "updatedAt": "2026-12-09T13:52:06Z"
   },
   {
    "path": "sets/region/cn-ipv4.list",
@@ -187,11 +187,11 @@
    "displayName": "中国大陆 IPv6 地址段",
    "category": "region",
    "tags": [],
-   "ruleCount": 2047,
+   "ruleCount": 2048,
    "layer": "authored",
    "summary": "分配给中国大陆组织的 IPv6 网段,来自 APNIC 每日发布的注册数据。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-05T09:55:50Z"
+   "updatedAt": "2026-12-09T13:52:06Z"
   },
   {
    "path": "sets/shopping/alibaba.list",
@@ -320,9 +320,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt"
    },
-   "ruleCount": 210950,
-   "updatedAt": "2026-12-08T12:31:03Z",
-   "contentHash": "79e49f11a359500fa6f297b153b871619a7d7990527d8c0ebc20d248fb69601c"
+   "ruleCount": 211341,
+   "updatedAt": "2026-12-09T13:52:06Z",
+   "contentHash": "987675b66ddba6584491aeade881eb15e2731988df9b7714e028e810637e783f"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt",
@@ -462,8 +462,8 @@
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/tld-not-cn.txt"
    },
    "ruleCount": 817,
-   "updatedAt": "2026-12-06T09:36:02Z",
-   "contentHash": "bdec1b155c0457f2a179e09551fa109664e0045d63a2ce510fa3ed1712a97ae2"
+   "updatedAt": "2026-12-09T13:52:06Z",
+   "contentHash": "210c3b559d414a276ef74da90309675f1c387bdb91cf853e89c9e6430612391f"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/private.txt",

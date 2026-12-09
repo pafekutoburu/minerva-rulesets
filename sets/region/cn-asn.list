@@ -1,7 +1,7 @@
 # 中国大陆自治系统号(ASN)
 # Source: APNIC delegated-apnic-latest(注册机构一手数据)
-# Generated: 2026-11-25T10:38:11Z
-# Rules: 6399
+# Generated: 2026-12-09T13:52:06Z
+# Rules: 6400
 #
 IP-ASN,3460,no-resolve
 IP-ASN,3717,no-resolve
@@ -6402,3 +6402,4 @@ IP-ASN,155000,no-resolve
 IP-ASN,155002,no-resolve
 IP-ASN,155102,no-resolve
 IP-ASN,155103,no-resolve
+IP-ASN,155173,no-resolve
