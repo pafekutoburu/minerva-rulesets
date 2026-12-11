@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "baseURL": "https://raw.githubusercontent.com/pafekutoburu/minerva-rulesets/refs/heads/main/",
- "generatedAt": "2026-12-10T16:04:18Z",
+ "generatedAt": "2026-12-11T17:17:19Z",
  "entries": [
   {
    "path": "sets/ai/anthropic.list",
@@ -47,11 +47,11 @@
    "displayName": "GitHub 服务 IP 段",
    "category": "dev",
    "tags": [],
-   "ruleCount": 189,
+   "ruleCount": 193,
    "layer": "authored",
    "summary": "GitHub 自家服务(网页、API、git 传输、Packages、Pages)的 IP 段,取自 GitHub 官方接口,每天自动跟随。⚠️ 只有 IP 段没有域名 —— 官方没发布域名清单,我们不替它编。⚠️ 不含 Actions/Codespaces/Copilot:那几项跑在 Azure 上,官方给的是 Azure 的地址段(七千多条),不是 GitHub 自己的服务端点。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-10T16:04:18Z"
+   "updatedAt": "2026-12-11T17:17:19Z"
   },
   {
    "path": "sets/finance/banks-cn.list",
@@ -278,9 +278,9 @@
     "license": "MIT",
     "listURL": "https://anti-ad.net/surge.txt"
    },
-   "ruleCount": 102453,
-   "updatedAt": "2026-12-08T06:11:04Z",
-   "contentHash": "263423a0abded3380c5abb0942021e6e065dc48d48b302081888c6765b2604b4"
+   "ruleCount": 103529,
+   "updatedAt": "2026-12-11T09:20:09Z",
+   "contentHash": "bb6a1c194835207afb11c14665e3bfaa243900c70cecda2217febc807052a84e"
   },
   {
    "path": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
@@ -320,9 +320,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt"
    },
-   "ruleCount": 211725,
-   "updatedAt": "2026-12-10T16:04:18Z",
-   "contentHash": "c45e565d6544b093e5a5ad1ab12d069d4311e1c4bbe8ad24d4b32b829daf435a"
+   "ruleCount": 212101,
+   "updatedAt": "2026-12-11T17:17:19Z",
+   "contentHash": "c3f49504d40a375e2229e9df603e662f712560598364be84702c2c3c54b80e8c"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt",

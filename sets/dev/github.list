@@ -1,7 +1,7 @@
 # GitHub 服务 IP 段
 # Source: GitHub 官方 api.github.com/meta 的 web/api/git/packages/pages 段(厂商一手数据)
-# Generated: 2026-12-10T16:04:18Z
-# Rules: 189
+# Generated: 2026-12-11T17:17:19Z
+# Rules: 193
 #
 IP-CIDR,4.149.173.80/28,no-resolve
 IP-CIDR,4.158.254.48/28,no-resolve
@@ -168,7 +168,11 @@ IP-CIDR,172.130.45.112/28,no-resolve
 IP-CIDR,172.130.99.48/28,no-resolve
 IP-CIDR,172.130.153.16/28,no-resolve
 IP-CIDR,172.130.201.80/28,no-resolve
+IP-CIDR,172.131.120.80/28,no-resolve
+IP-CIDR,172.134.53.0/28,no-resolve
+IP-CIDR,172.134.120.128/28,no-resolve
 IP-CIDR,172.139.64.112/28,no-resolve
+IP-CIDR,172.170.96.144/28,no-resolve
 IP-CIDR,172.182.252.130/32,no-resolve
 IP-CIDR,172.182.252.133/32,no-resolve
 IP-CIDR,172.182.252.135/32,no-resolve
