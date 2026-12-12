@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "baseURL": "https://raw.githubusercontent.com/pafekutoburu/minerva-rulesets/refs/heads/main/",
- "generatedAt": "2026-12-11T17:17:19Z",
+ "generatedAt": "2026-12-12T16:11:14Z",
  "entries": [
   {
    "path": "sets/ai/anthropic.list",
@@ -51,7 +51,7 @@
    "layer": "authored",
    "summary": "GitHub 自家服务(网页、API、git 传输、Packages、Pages)的 IP 段,取自 GitHub 官方接口,每天自动跟随。⚠️ 只有 IP 段没有域名 —— 官方没发布域名清单,我们不替它编。⚠️ 不含 Actions/Codespaces/Copilot:那几项跑在 Azure 上,官方给的是 Azure 的地址段(七千多条),不是 GitHub 自己的服务端点。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-11T17:17:19Z"
+   "updatedAt": "2026-12-11T17:18:10Z"
   },
   {
    "path": "sets/finance/banks-cn.list",
@@ -154,11 +154,11 @@
    "displayName": "公开 STUN 服务器域名",
    "category": "network",
    "tags": [],
-   "ruleCount": 265,
+   "ruleCount": 267,
    "layer": "authored",
    "summary": "公开 STUN 服务器的域名。STUN 是设备用来发现自己公网 IP 的协议,浏览器里的 WebRTC 会用它。拦掉这些域名可以减少一类 IP 泄漏,代价是某些语音/视频通话可能受影响。候选名单来自 pradt2/always-online-stun(MIT),但收录判据是 Minerva 自己的:CI 每天向每台候选与在册服务器发真实 STUN 请求,只收 7 天内有响应的 —— 死掉的 STUN 服务器不会泄漏你的 IP,留着只是虚胖;哪天它复活了,次日就会回到清单里。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-06T09:36:51Z"
+   "updatedAt": "2026-12-12T16:11:14Z"
   },
   {
    "path": "sets/region/cn-asn.list",
@@ -320,9 +320,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt"
    },
-   "ruleCount": 212101,
-   "updatedAt": "2026-12-11T17:17:19Z",
-   "contentHash": "c3f49504d40a375e2229e9df603e662f712560598364be84702c2c3c54b80e8c"
+   "ruleCount": 212490,
+   "updatedAt": "2026-12-12T16:11:14Z",
+   "contentHash": "6e54071c659290981e7b8d6563a1ad5f9dc8c3919c3c0fb061ff5118cbe4b5d8"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt",
@@ -419,9 +419,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/gfw.txt"
    },
-   "ruleCount": 4487,
-   "updatedAt": "2026-12-05T09:55:03Z",
-   "contentHash": "a5719b2176c564c1e8a9856448627636dbcd5000ea52504d4000a5f6611ea9ab"
+   "ruleCount": 4489,
+   "updatedAt": "2026-12-12T16:11:14Z",
+   "contentHash": "e280cdc3f75e08502db4f8342705a58ebc6fa4b8297cadb0eabe24526af1a471"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/greatfire.txt",

@@ -1,7 +1,7 @@
 # 公开 STUN 服务器域名
 # Source: 候选名单:pradt2/always-online-stun(MIT);收录判据:本仓 CI 每日发真实 STUN Binding Request 验活,只收 7 天内有响应的(scripts/stun_check.py)
-# Generated: 2026-12-06T09:36:02Z
-# Rules: 265
+# Generated: 2026-12-12T16:11:14Z
+# Rules: 267
 #
 DOMAIN,relay.webwormhole.io
 DOMAIN,stun.1-voip.com
@@ -28,6 +28,7 @@ DOMAIN,stun.bcs2005.net
 DOMAIN,stun.bernardoprovenzano.net
 DOMAIN,stun.bethesda.net
 DOMAIN,stun.bitburger.de
+DOMAIN,stun.bluesip.net
 DOMAIN,stun.bridesbay.com
 DOMAIN,stun.business-isp.nl
 DOMAIN,stun.cablenet-as.net
@@ -161,6 +162,7 @@ DOMAIN,stun.ru-brides.com
 DOMAIN,stun.rynga.com
 DOMAIN,stun.sacko.com.au
 DOMAIN,stun.schlund.de
+DOMAIN,stun.sewan.fr
 DOMAIN,stun.shadrinsk.net
 DOMAIN,stun.signalwire.com
 DOMAIN,stun.simlar.org
