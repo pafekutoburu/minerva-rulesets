@@ -1,7 +1,7 @@
 # 中国大陆 IPv6 地址段
 # Source: APNIC delegated-apnic-latest(注册机构一手数据)
-# Generated: 2026-12-09T13:52:06Z
-# Rules: 2048
+# Generated: 2026-12-16T12:56:53Z
+# Rules: 2047
 #
 IP-CIDR6,2001:250::/35,no-resolve
 IP-CIDR6,2001:250:2000::/35,no-resolve
@@ -714,7 +714,6 @@ IP-CIDR6,2402:32e0::/32,no-resolve
 IP-CIDR6,2402:3320::/32,no-resolve
 IP-CIDR6,2402:33a0::/32,no-resolve
 IP-CIDR6,2402:33c0::/32,no-resolve
-IP-CIDR6,2402:33e0::/32,no-resolve
 IP-CIDR6,2402:34e0::/32,no-resolve
 IP-CIDR6,2402:36e0::/32,no-resolve
 IP-CIDR6,2402:39c0::/32,no-resolve
