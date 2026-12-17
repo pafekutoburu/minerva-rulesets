@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "baseURL": "https://raw.githubusercontent.com/pafekutoburu/minerva-rulesets/refs/heads/main/",
- "generatedAt": "2026-12-16T12:56:53Z",
+ "generatedAt": "2026-12-17T07:52:20Z",
  "entries": [
   {
    "path": "sets/ai/anthropic.list",
@@ -79,7 +79,7 @@
    "layer": "mirrored",
    "summary": "⚠️ 这是一份混装清单,照 v2fly 社区库的 category-finance 原样收录:全球券商与金融科技(盈透 IBKR、嘉信 Schwab、富途、老虎、长桥、Wise、N26、Stripe 等)加上伊朗、日本、缅甸、俄罗斯的银行。不含中国大陆的银行与券商,那两份单独列。Minerva 只换写法、不改内容。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-16T12:56:53Z",
+   "updatedAt": "2026-12-16T12:57:42Z",
    "upstream": {
     "repository": "v2fly/domain-list-community",
     "homepage": "https://github.com/v2fly/domain-list-community",
@@ -158,7 +158,7 @@
    "layer": "authored",
    "summary": "公开 STUN 服务器的域名。STUN 是设备用来发现自己公网 IP 的协议,浏览器里的 WebRTC 会用它。拦掉这些域名可以减少一类 IP 泄漏,代价是某些语音/视频通话可能受影响。候选名单来自 pradt2/always-online-stun(MIT),但收录判据是 Minerva 自己的:CI 每天向每台候选与在册服务器发真实 STUN 请求,只收 7 天内有响应的 —— 死掉的 STUN 服务器不会泄漏你的 IP,留着只是虚胖;哪天它复活了,次日就会回到清单里。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-16T12:56:53Z"
+   "updatedAt": "2026-12-16T12:57:42Z"
   },
   {
    "path": "sets/region/cn-asn.list",
@@ -169,7 +169,7 @@
    "layer": "authored",
    "summary": "分配给中国大陆组织的自治系统号(ASN)。ASN 是「一整家网络运营商」的编号,比按 IP 段判断更粗但更稳,来自 APNIC 每日发布的注册数据。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-16T12:56:53Z"
+   "updatedAt": "2026-12-16T12:57:42Z"
   },
   {
    "path": "sets/region/cn-ipv4.list",
@@ -180,7 +180,7 @@
    "layer": "authored",
    "summary": "分配给中国大陆组织的 IPv4 网段,来自 APNIC 每日发布的注册数据。⚠️ Surge 内建的 GEOIP,CN 已经覆盖了大部分同类需求,这份的价值在于来源可查。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-16T12:56:53Z"
+   "updatedAt": "2026-12-16T12:57:42Z"
   },
   {
    "path": "sets/region/cn-ipv6.list",
@@ -191,7 +191,7 @@
    "layer": "authored",
    "summary": "分配给中国大陆组织的 IPv6 网段,来自 APNIC 每日发布的注册数据。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-16T12:56:53Z"
+   "updatedAt": "2026-12-16T12:57:42Z"
   },
   {
    "path": "sets/shopping/alibaba.list",
@@ -278,9 +278,9 @@
     "license": "MIT",
     "listURL": "https://anti-ad.net/surge.txt"
    },
-   "ruleCount": 101921,
-   "updatedAt": "2026-12-14T08:06:18Z",
-   "contentHash": "327e946fbfc935fd44f10ae30cd023e965ee93f881ce4a80d41d8707873e680e"
+   "ruleCount": 102725,
+   "updatedAt": "2026-12-17T05:29:04Z",
+   "contentHash": "ce756a89cf5e521133c9b1e94a248e3d2debb385041c0ebb4ad4ea6048b8ba4c"
   },
   {
    "path": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
@@ -320,9 +320,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt"
    },
-   "ruleCount": 215328,
-   "updatedAt": "2026-12-16T12:56:53Z",
-   "contentHash": "f8f1510cd1d4ca1a89d5445a38b355048fa62a03235f673d36e9ee3cf4927fd3"
+   "ruleCount": 215720,
+   "updatedAt": "2026-12-17T07:52:20Z",
+   "contentHash": "8049b1cd8fdd64e33cbe4a6f00c272152840f2ff6695456fa5e76de12a8fd3a5"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt",
