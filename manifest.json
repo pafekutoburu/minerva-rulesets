@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "baseURL": "https://raw.githubusercontent.com/pafekutoburu/minerva-rulesets/refs/heads/main/",
- "generatedAt": "2026-12-17T07:52:20Z",
+ "generatedAt": "2026-12-18T07:27:26Z",
  "entries": [
   {
    "path": "sets/ai/anthropic.list",
@@ -47,11 +47,11 @@
    "displayName": "GitHub 服务 IP 段",
    "category": "dev",
    "tags": [],
-   "ruleCount": 193,
+   "ruleCount": 195,
    "layer": "authored",
    "summary": "GitHub 自家服务(网页、API、git 传输、Packages、Pages)的 IP 段,取自 GitHub 官方接口,每天自动跟随。⚠️ 只有 IP 段没有域名 —— 官方没发布域名清单,我们不替它编。⚠️ 不含 Actions/Codespaces/Copilot:那几项跑在 Azure 上,官方给的是 Azure 的地址段(七千多条),不是 GitHub 自己的服务端点。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-11T17:18:10Z"
+   "updatedAt": "2026-12-18T07:27:26Z"
   },
   {
    "path": "sets/finance/banks-cn.list",
@@ -165,33 +165,33 @@
    "displayName": "中国大陆自治系统号(ASN)",
    "category": "region",
    "tags": [],
-   "ruleCount": 6399,
+   "ruleCount": 6398,
    "layer": "authored",
    "summary": "分配给中国大陆组织的自治系统号(ASN)。ASN 是「一整家网络运营商」的编号,比按 IP 段判断更粗但更稳,来自 APNIC 每日发布的注册数据。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-16T12:57:42Z"
+   "updatedAt": "2026-12-18T07:27:26Z"
   },
   {
    "path": "sets/region/cn-ipv4.list",
    "displayName": "中国大陆 IPv4 地址段",
    "category": "region",
    "tags": [],
-   "ruleCount": 8796,
+   "ruleCount": 8795,
    "layer": "authored",
    "summary": "分配给中国大陆组织的 IPv4 网段,来自 APNIC 每日发布的注册数据。⚠️ Surge 内建的 GEOIP,CN 已经覆盖了大部分同类需求,这份的价值在于来源可查。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-16T12:57:42Z"
+   "updatedAt": "2026-12-18T07:27:26Z"
   },
   {
    "path": "sets/region/cn-ipv6.list",
    "displayName": "中国大陆 IPv6 地址段",
    "category": "region",
    "tags": [],
-   "ruleCount": 2047,
+   "ruleCount": 2046,
    "layer": "authored",
    "summary": "分配给中国大陆组织的 IPv6 网段,来自 APNIC 每日发布的注册数据。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-16T12:57:42Z"
+   "updatedAt": "2026-12-18T07:27:26Z"
   },
   {
    "path": "sets/shopping/alibaba.list",
@@ -320,9 +320,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt"
    },
-   "ruleCount": 215720,
-   "updatedAt": "2026-12-17T07:52:20Z",
-   "contentHash": "8049b1cd8fdd64e33cbe4a6f00c272152840f2ff6695456fa5e76de12a8fd3a5"
+   "ruleCount": 216115,
+   "updatedAt": "2026-12-18T07:27:26Z",
+   "contentHash": "60f05127610bfd38773875990eb8567a8f30f79ebfc8fa92f883b5b6c0df9cee"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt",
@@ -361,8 +361,8 @@
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/icloud.txt"
    },
    "ruleCount": 53,
-   "updatedAt": "2026-12-02T23:29:51Z",
-   "contentHash": "ef604336e635c0d8951dfe925f37cf39853274f87ee52283bec0a244c709a77d"
+   "updatedAt": "2026-12-18T07:27:26Z",
+   "contentHash": "e63dc725673260d3bb0f5a74884ce4dcb1d1e114a0839aeda3707e5ea6490e4c"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/google.txt",
@@ -419,9 +419,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/gfw.txt"
    },
-   "ruleCount": 4489,
-   "updatedAt": "2026-12-12T16:11:14Z",
-   "contentHash": "e280cdc3f75e08502db4f8342705a58ebc6fa4b8297cadb0eabe24526af1a471"
+   "ruleCount": 4490,
+   "updatedAt": "2026-12-18T07:27:26Z",
+   "contentHash": "0070f3adad9cc8b46dc2a5f172ae49945e2fc278e8abe1004874792e335407b9"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/greatfire.txt",
@@ -462,8 +462,8 @@
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/tld-not-cn.txt"
    },
    "ruleCount": 817,
-   "updatedAt": "2026-12-09T13:52:06Z",
-   "contentHash": "210c3b559d414a276ef74da90309675f1c387bdb91cf853e89c9e6430612391f"
+   "updatedAt": "2026-12-18T07:27:26Z",
+   "contentHash": "055b1c8f64178816210c4ce6c2610e2972f107cdfba89e96ef3b95a34072324d"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/private.txt",
@@ -482,8 +482,8 @@
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/private.txt"
    },
    "ruleCount": 132,
-   "updatedAt": "2026-10-18T06:44:37Z",
-   "contentHash": "44e02418cff1f9a68449877bfc450334311c55580a06971c256894307d400e84"
+   "updatedAt": "2026-12-18T07:27:26Z",
+   "contentHash": "d2028cded1294f9851d04263e111df9e94c4b2d262d855e778a8cf77f552392c"
   },
   {
    "path": "https://ruleset.skk.moe/List/domainset/game-download.conf",
@@ -502,9 +502,9 @@
     "license": "AGPL-3.0",
     "listURL": "https://ruleset.skk.moe/List/domainset/game-download.conf"
    },
-   "ruleCount": 53,
-   "updatedAt": "2026-11-30T10:44:09Z",
-   "contentHash": "fcb468fdb736d3a053b1d594bac8c8688fe694d177df7996b05c8f9bdfdc9713"
+   "ruleCount": 52,
+   "updatedAt": "2026-12-18T07:27:26Z",
+   "contentHash": "0910b1af884031deb75c42c9fadb164e98844338ed37dfd0a30db2c0b88091db"
   }
  ]
 }
