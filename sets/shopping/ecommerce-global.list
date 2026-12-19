@@ -1,7 +1,7 @@
 # 电商与零售品牌域名(中国大陆以外)
 # Source: v2fly/domain-list-community 官方发布物 dlc.dat_plain.yml 的「category-ecommerce」(MIT);@属性已去除、取整份清单
-# Generated: 2026-11-22T08:57:34Z
-# Rules: 1329
+# Generated: 2026-12-19T07:08:58Z
+# Rules: 1331
 #
 DOMAIN,ad.ozone.ru
 DOMAIN,ads-gate.wildberries.ru
@@ -623,6 +623,8 @@ DOMAIN-SUFFIX,glitchproductions.store
 DOMAIN-SUFFIX,gmossp-sp.jp
 DOMAIN-SUFFIX,goldnikeclub.com
 DOMAIN-SUFFIX,gonike.com
+DOMAIN-SUFFIX,goq.co.jp
+DOMAIN-SUFFIX,goqsystem.com
 DOMAIN-SUFFIX,gscanada.info
 DOMAIN-SUFFIX,gsccdn.com
 DOMAIN-SUFFIX,gslink.us
