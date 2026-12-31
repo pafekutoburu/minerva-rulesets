@@ -1,7 +1,7 @@
 # 券商、金融科技与部分海外银行域名
 # Source: v2fly/domain-list-community 官方发布物 dlc.dat_plain.yml 的「category-finance」(MIT);@属性已去除、取整份清单
-# Generated: 2026-12-19T07:08:58Z
-# Rules: 1275
+# Generated: 2026-12-31T08:43:25Z
+# Rules: 1277
 #
 DOMAIN,standchartbank.sc.omtrdc.net
 DOMAIN,standchartbank.tt.omtrdc.net
@@ -1062,6 +1062,7 @@ DOMAIN-SUFFIX,travelexch.com
 DOMAIN-SUFFIX,travelexmoneycard.com
 DOMAIN-SUFFIX,tsbnk.ru
 DOMAIN-SUFFIX,tsukubabank.co.jp
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,tuncommercialbank.com
 DOMAIN-SUFFIX,uab.com.mm
 DOMAIN-SUFFIX,ubrr.ru
@@ -1228,6 +1229,7 @@ DOMAIN-SUFFIX,visasoutheasteurope.com
 DOMAIN-SUFFIX,visb.org
 DOMAIN-SUFFIX,vlb100.ru
 DOMAIN-SUFFIX,vlbb.ru
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vtb-direct.com
 DOMAIN-SUFFIX,vtb-grants.fut.ru
 DOMAIN-SUFFIX,vtb.com
