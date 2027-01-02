@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "baseURL": "https://raw.githubusercontent.com/pafekutoburu/minerva-rulesets/refs/heads/main/",
- "generatedAt": "2026-12-31T08:43:25Z",
+ "generatedAt": "2027-01-02T08:37:53Z",
  "entries": [
   {
    "path": "sets/ai/anthropic.list",
@@ -62,7 +62,7 @@
    "layer": "mirrored",
    "summary": "中国大陆几家大型银行的域名:工商银行、建设银行、中国银行、招商银行、中信银行、汇丰中国,以及银联。⚠️ 只覆盖 v2fly 社区整理过的这几家,不是全部银行。Minerva 只换写法、不改内容。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-31T08:43:25Z",
+   "updatedAt": "2026-12-31T08:44:14Z",
    "upstream": {
     "repository": "v2fly/domain-list-community",
     "homepage": "https://github.com/v2fly/domain-list-community",
@@ -75,11 +75,11 @@
    "displayName": "券商、金融科技与部分海外银行域名",
    "category": "finance",
    "tags": [],
-   "ruleCount": 1277,
+   "ruleCount": 1279,
    "layer": "mirrored",
    "summary": "⚠️ 这是一份混装清单,照 v2fly 社区库的 category-finance 原样收录:全球券商与金融科技(盈透 IBKR、嘉信 Schwab、富途、老虎、长桥、Wise、N26、Stripe 等)加上伊朗、日本、缅甸、俄罗斯的银行。不含中国大陆的银行与券商,那两份单独列。Minerva 只换写法、不改内容。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-31T08:43:25Z",
+   "updatedAt": "2027-01-02T08:37:53Z",
    "upstream": {
     "repository": "v2fly/domain-list-community",
     "homepage": "https://github.com/v2fly/domain-list-community",
@@ -113,7 +113,7 @@
    "layer": "mirrored",
    "summary": "中国大陆的游戏平台与厂商:腾讯游戏、米哈游国服、库洛、心动、西山居、4399、B 站游戏、阿里游戏等。内容来自 v2fly 社区维护的域名库(MIT),Minerva 只换写法、不改内容。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-31T08:43:25Z",
+   "updatedAt": "2026-12-31T08:44:14Z",
    "upstream": {
     "repository": "v2fly/domain-list-community",
     "homepage": "https://github.com/v2fly/domain-list-community",
@@ -130,7 +130,7 @@
    "layer": "mirrored",
    "summary": "中国大陆以外的游戏平台与厂商:Steam、Epic、任天堂、PlayStation、Xbox、暴雪、Riot、EA、育碧、Rockstar 等,含它们的登录、商店与对战服务域名。内容来自 v2fly 社区维护的域名库(MIT),由社区按公开信息整理,Minerva 只把官方发布物换成 Surge 的写法,一条不增、一条不删。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-31T08:43:25Z",
+   "updatedAt": "2026-12-31T08:44:14Z",
    "upstream": {
     "repository": "v2fly/domain-list-community",
     "homepage": "https://github.com/v2fly/domain-list-community",
@@ -158,18 +158,18 @@
    "layer": "authored",
    "summary": "公开 STUN 服务器的域名。STUN 是设备用来发现自己公网 IP 的协议,浏览器里的 WebRTC 会用它。拦掉这些域名可以减少一类 IP 泄漏,代价是某些语音/视频通话可能受影响。候选名单来自 pradt2/always-online-stun(MIT),但收录判据是 Minerva 自己的:CI 每天向每台候选与在册服务器发真实 STUN 请求,只收 7 天内有响应的 —— 死掉的 STUN 服务器不会泄漏你的 IP,留着只是虚胖;哪天它复活了,次日就会回到清单里。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-31T08:43:25Z"
+   "updatedAt": "2026-12-31T08:44:14Z"
   },
   {
    "path": "sets/region/cn-asn.list",
    "displayName": "中国大陆自治系统号(ASN)",
    "category": "region",
    "tags": [],
-   "ruleCount": 6398,
+   "ruleCount": 6397,
    "layer": "authored",
    "summary": "分配给中国大陆组织的自治系统号(ASN)。ASN 是「一整家网络运营商」的编号,比按 IP 段判断更粗但更稳,来自 APNIC 每日发布的注册数据。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-18T07:28:07Z"
+   "updatedAt": "2027-01-02T08:37:53Z"
   },
   {
    "path": "sets/region/cn-ipv4.list",
@@ -202,7 +202,7 @@
    "layer": "mirrored",
    "summary": "阿里巴巴系的域名:淘宝、天猫、阿里云、高德、菜鸟、钉钉、饿了么、优酷、UC 等,来自 v2fly 社区维护的域名库(MIT)。Minerva 只换写法、不改内容。",
    "directive": "RULE-SET",
-   "updatedAt": "2026-12-31T08:43:25Z",
+   "updatedAt": "2026-12-31T08:44:14Z",
    "upstream": {
     "repository": "v2fly/domain-list-community",
     "homepage": "https://github.com/v2fly/domain-list-community",
@@ -278,9 +278,9 @@
     "license": "MIT",
     "listURL": "https://anti-ad.net/surge.txt"
    },
-   "ruleCount": 107233,
-   "updatedAt": "2026-12-29T02:02:22Z",
-   "contentHash": "3f748cd5d5369b71935c511d0f2f083fa3600c0768d3363f5112367b908e277b"
+   "ruleCount": 108948,
+   "updatedAt": "2027-01-01T23:57:07Z",
+   "contentHash": "924844ff10cbb377f9790cf0035b4bc2908b1baf359ac7b95f3af2f78abe2520"
   },
   {
    "path": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
@@ -320,9 +320,9 @@
     "license": "GPL-3.0",
     "listURL": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt"
    },
-   "ruleCount": 222487,
-   "updatedAt": "2026-12-31T08:43:25Z",
-   "contentHash": "2f720e9ac231f52da6265a97a50f4dfeaeacdfb322fac6231de5f9515e9f8744"
+   "ruleCount": 223271,
+   "updatedAt": "2027-01-02T08:37:53Z",
+   "contentHash": "ee083027dd4094cd42341f566986ac6c3dca655c85bb66232807521a12b77b04"
   },
   {
    "path": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt",
